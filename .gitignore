@@ -1,0 +1,15 @@
+# Local DB & temp files
+*.mdf
+*.ldf
+*.bak
+*.sqlite
+*.db
+
+# OS & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+__pycache__/
+*.pyc
