@@ -1,0 +1,121 @@
+customer_id,customer_name,region,industry,customer_tier,credit_limit_usd,signup_date,is_active
+C-0001,Account 1 Corp,North America,Logistics,Enterprise,300000,2025-04-11,1
+C-0002,Account 2 Corp,EMEA,Retail,Enterprise,300000,2024-10-12,1
+C-0003,Account 3 Corp,APAC,Logistics,Enterprise,300000,2025-02-18,1
+C-0004,Account 4 Corp,LATAM,Manufacturing,Enterprise,300000,2025-05-30,1
+C-0005,Account 5 Corp,North America,Retail,Enterprise,300000,2025-07-24,1
+C-0006,Account 6 Corp,EMEA,Logistics,Enterprise,300000,2025-12-29,1
+C-0007,Account 7 Corp,APAC,Retail,Enterprise,300000,2026-01-23,1
+C-0008,Account 8 Corp,LATAM,Healthcare,Enterprise,300000,2024-02-12,1
+C-0009,Account 9 Corp,North America,Financial Services,Enterprise,300000,2025-10-12,1
+C-0010,Account 10 Corp,EMEA,Technology,Enterprise,300000,2025-12-31,1
+C-0011,Account 11 Corp,APAC,Retail,Enterprise,300000,2025-01-14,1
+C-0012,Account 12 Corp,LATAM,Technology,Enterprise,300000,2024-06-24,1
+C-0013,Account 13 Corp,North America,Logistics,Enterprise,300000,2024-10-11,1
+C-0014,Account 14 Corp,EMEA,Technology,Enterprise,300000,2025-06-17,1
+C-0015,Account 15 Corp,APAC,Retail,Enterprise,300000,2025-08-11,1
+C-0016,Account 16 Corp,LATAM,Technology,Enterprise,300000,2025-10-25,1
+C-0017,Account 17 Corp,North America,Retail,Enterprise,300000,2025-08-12,1
+C-0018,Account 18 Corp,EMEA,Logistics,Enterprise,300000,2025-06-25,1
+C-0019,Account 19 Corp,APAC,Logistics,Enterprise,300000,2024-02-10,1
+C-0020,Account 20 Corp,LATAM,Technology,Enterprise,300000,2025-02-17,1
+C-0021,Account 21 Corp,North America,Retail,Enterprise,300000,2024-08-17,1
+C-0022,Account 22 Corp,EMEA,Healthcare,Enterprise,300000,2026-05-21,1
+C-0023,Account 23 Corp,APAC,Logistics,Enterprise,300000,2025-07-14,1
+C-0024,Account 24 Corp,LATAM,Financial Services,Enterprise,300000,2025-08-19,1
+C-0025,Account 25 Corp,North America,Healthcare,Enterprise,300000,2024-06-06,1
+C-0026,Account 26 Corp,EMEA,Manufacturing,Enterprise,300000,2025-02-23,1
+C-0027,Account 27 Corp,APAC,Logistics,Enterprise,300000,2026-05-26,1
+C-0028,Account 28 Corp,LATAM,Manufacturing,Enterprise,300000,2024-02-13,1
+C-0029,Account 29 Corp,North America,Financial Services,Enterprise,300000,2025-08-22,1
+C-0030,Account 30 Corp,EMEA,Financial Services,Enterprise,300000,2024-02-20,1
+C-0031,Account 31 Corp,APAC,Logistics,Mid-Market,120000,2024-10-02,1
+C-0032,Account 32 Corp,LATAM,Healthcare,Mid-Market,120000,2024-11-10,1
+C-0033,Account 33 Corp,North America,Logistics,Mid-Market,120000,2025-11-12,1
+C-0034,Account 34 Corp,EMEA,Retail,Mid-Market,120000,2024-09-13,1
+C-0035,Account 35 Corp,APAC,Manufacturing,Mid-Market,120000,2026-03-16,1
+C-0036,Account 36 Corp,LATAM,Technology,Mid-Market,120000,2024-04-30,1
+C-0037,Account 37 Corp,North America,Manufacturing,Mid-Market,120000,2024-05-24,1
+C-0038,Account 38 Corp,EMEA,Logistics,Mid-Market,120000,2025-04-21,1
+C-0039,Account 39 Corp,APAC,Logistics,Mid-Market,120000,2025-01-11,1
+C-0040,Account 40 Corp,LATAM,Retail,Mid-Market,120000,2024-06-06,1
+C-0041,Account 41 Corp,North America,Logistics,Mid-Market,120000,2024-08-29,1
+C-0042,Account 42 Corp,EMEA,Healthcare,Mid-Market,120000,2025-05-15,1
+C-0043,Account 43 Corp,APAC,Financial Services,Mid-Market,120000,2026-03-01,1
+C-0044,Account 44 Corp,LATAM,Technology,Mid-Market,120000,2026-01-27,1
+C-0045,Account 45 Corp,North America,Retail,Mid-Market,120000,2025-01-25,1
+C-0046,Account 46 Corp,EMEA,Financial Services,Mid-Market,120000,2024-10-11,1
+C-0047,Account 47 Corp,APAC,Logistics,Mid-Market,120000,2026-02-03,1
+C-0048,Account 48 Corp,LATAM,Retail,Mid-Market,120000,2025-02-05,1
+C-0049,Account 49 Corp,North America,Technology,Mid-Market,120000,2024-03-26,1
+C-0050,Account 50 Corp,EMEA,Financial Services,Mid-Market,120000,2025-05-28,1
+C-0051,Account 51 Corp,APAC,Healthcare,Mid-Market,120000,2025-07-30,1
+C-0052,Account 52 Corp,LATAM,Manufacturing,Mid-Market,120000,2025-11-06,1
+C-0053,Account 53 Corp,North America,Financial Services,Mid-Market,120000,2024-06-18,1
+C-0054,Account 54 Corp,EMEA,Logistics,Mid-Market,120000,2026-05-19,1
+C-0055,Account 55 Corp,APAC,Manufacturing,Mid-Market,120000,2024-11-14,1
+C-0056,Account 56 Corp,LATAM,Technology,Mid-Market,120000,2025-10-02,1
+C-0057,Account 57 Corp,North America,Financial Services,Mid-Market,120000,2024-11-06,1
+C-0058,Account 58 Corp,EMEA,Retail,Mid-Market,120000,2024-08-23,1
+C-0059,Account 59 Corp,APAC,Manufacturing,Mid-Market,120000,2024-09-13,1
+C-0060,Account 60 Corp,LATAM,Manufacturing,Mid-Market,120000,2025-01-05,1
+C-0061,Account 61 Corp,North America,Financial Services,Mid-Market,120000,2024-05-16,1
+C-0062,Account 62 Corp,EMEA,Retail,Mid-Market,120000,2026-04-09,1
+C-0063,Account 63 Corp,APAC,Financial Services,Mid-Market,120000,2025-11-04,1
+C-0064,Account 64 Corp,LATAM,Healthcare,Mid-Market,120000,2026-05-20,1
+C-0065,Account 65 Corp,North America,Manufacturing,Mid-Market,120000,2025-07-04,1
+C-0066,Account 66 Corp,EMEA,Technology,Mid-Market,120000,2026-03-04,1
+C-0067,Account 67 Corp,APAC,Financial Services,Mid-Market,120000,2024-09-23,1
+C-0068,Account 68 Corp,LATAM,Logistics,Mid-Market,120000,2025-11-05,1
+C-0069,Account 69 Corp,North America,Retail,Mid-Market,120000,2024-06-25,1
+C-0070,Account 70 Corp,EMEA,Healthcare,Mid-Market,120000,2024-05-09,1
+C-0071,Account 71 Corp,APAC,Logistics,Mid-Market,120000,2025-08-03,1
+C-0072,Account 72 Corp,LATAM,Retail,Mid-Market,120000,2025-01-10,1
+C-0073,Account 73 Corp,North America,Financial Services,Mid-Market,120000,2025-11-14,1
+C-0074,Account 74 Corp,EMEA,Healthcare,Mid-Market,120000,2024-06-11,1
+C-0075,Account 75 Corp,APAC,Manufacturing,Mid-Market,120000,2025-08-24,1
+C-0076,Account 76 Corp,LATAM,Manufacturing,SMB,45000,2024-04-26,1
+C-0077,Account 77 Corp,North America,Retail,SMB,45000,2024-08-28,1
+C-0078,Account 78 Corp,EMEA,Manufacturing,SMB,45000,2025-03-06,1
+C-0079,Account 79 Corp,APAC,Healthcare,SMB,45000,2024-12-12,1
+C-0080,Account 80 Corp,LATAM,Financial Services,SMB,45000,2024-11-21,1
+C-0081,Account 81 Corp,North America,Technology,SMB,45000,2025-09-05,1
+C-0082,Account 82 Corp,EMEA,Healthcare,SMB,45000,2024-09-29,1
+C-0083,Account 83 Corp,APAC,Logistics,SMB,45000,2024-06-19,1
+C-0084,Account 84 Corp,LATAM,Technology,SMB,45000,2025-03-27,1
+C-0085,Account 85 Corp,North America,Healthcare,SMB,45000,2026-04-05,1
+C-0086,Account 86 Corp,EMEA,Logistics,SMB,45000,2024-05-27,1
+C-0087,Account 87 Corp,APAC,Healthcare,SMB,45000,2026-02-25,1
+C-0088,Account 88 Corp,LATAM,Healthcare,SMB,45000,2025-03-28,1
+C-0089,Account 89 Corp,North America,Financial Services,SMB,45000,2024-03-28,1
+C-0090,Account 90 Corp,EMEA,Healthcare,SMB,45000,2025-08-21,1
+C-0091,Account 91 Corp,APAC,Technology,SMB,45000,2025-01-20,1
+C-0092,Account 92 Corp,LATAM,Financial Services,SMB,45000,2025-05-21,1
+C-0093,Account 93 Corp,North America,Technology,SMB,45000,2026-06-06,1
+C-0094,Account 94 Corp,EMEA,Logistics,SMB,45000,2025-03-01,1
+C-0095,Account 95 Corp,APAC,Financial Services,SMB,45000,2024-03-01,1
+C-0096,Account 96 Corp,LATAM,Logistics,SMB,45000,2025-06-01,1
+C-0097,Account 97 Corp,North America,Financial Services,SMB,45000,2024-03-16,1
+C-0098,Account 98 Corp,EMEA,Logistics,SMB,45000,2025-05-07,1
+C-0099,Account 99 Corp,APAC,Healthcare,SMB,45000,2025-07-15,1
+C-0100,Account 100 Corp,LATAM,Technology,SMB,45000,2024-06-04,1
+C-0101,Account 101 Corp,North America,Retail,SMB,45000,2024-01-14,1
+C-0102,Account 102 Corp,EMEA,Retail,SMB,45000,2024-08-27,1
+C-0103,Account 103 Corp,APAC,Healthcare,SMB,45000,2026-04-10,1
+C-0104,Account 104 Corp,LATAM,Manufacturing,SMB,45000,2024-07-03,1
+C-0105,Account 105 Corp,North America,Healthcare,SMB,45000,2026-04-08,1
+C-0106,Account 106 Corp,EMEA,Technology,SMB,45000,2024-01-27,1
+C-0107,Account 107 Corp,APAC,Manufacturing,SMB,45000,2025-08-18,1
+C-0108,Account 108 Corp,LATAM,Logistics,SMB,45000,2024-05-16,1
+C-0109,Account 109 Corp,North America,Technology,SMB,45000,2024-06-04,1
+C-0110,Account 110 Corp,EMEA,Retail,SMB,45000,2024-08-15,1
+C-0111,Account 111 Corp,APAC,Financial Services,SMB,45000,2025-03-25,1
+C-0112,Account 112 Corp,LATAM,Healthcare,SMB,45000,2025-10-20,1
+C-0113,Account 113 Corp,North America,Healthcare,SMB,45000,2025-10-14,1
+C-0114,Account 114 Corp,EMEA,Healthcare,SMB,45000,2025-11-09,1
+C-0115,Account 115 Corp,APAC,Financial Services,SMB,45000,2025-07-25,1
+C-0116,Account 116 Corp,LATAM,Logistics,SMB,45000,2025-06-23,1
+C-0117,Account 117 Corp,North America,Logistics,SMB,45000,2024-12-14,1
+C-0118,Account 118 Corp,EMEA,Manufacturing,SMB,45000,2024-07-13,1
+C-0119,Account 119 Corp,APAC,Healthcare,SMB,45000,2025-04-12,1
+C-0120,Account 120 Corp,LATAM,Technology,SMB,45000,2025-06-25,1
